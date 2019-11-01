@@ -9,3 +9,9 @@ Welcome to the backbone-scrapped wiki!
 public class Task {
 }
 ```
+
+
+```mermaid
+graph TD
+a --> b
+```
